@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="web/waifu-chat/img/senyum.webp" alt="Elysia tersenyum" width="220">
+<img src="web/waifu-chat/img/tertawa.webp" alt="Elysia tertawa" width="220">
 
 # 💖 Elysia Chat
 
