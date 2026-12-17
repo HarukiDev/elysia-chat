@@ -1,162 +1,167 @@
 <div align="center">
-
-<img src="web/waifu-chat/img/tertawa.webp" alt="Elysia tertawa" width="220">
-
+ 
+<img src="web/waifu-chat/img/tertawa.webp" alt="Elysia laughing" width="220">
+ 
 # 💖 Elysia Chat
-
-**Ngobrol santai sama Elysia, cewek anime yang ceria, usil, dan manja.**
-Ekspresinya berubah mengikuti suasana hati setiap kali dia membalas~
-
-[![Live Demo](https://img.shields.io/badge/🌸_Coba_Sekarang-elysia--chat.workers.dev-ff69b4?style=for-the-badge)](https://elysia-chat.jimmydragneel01.workers.dev)
-
+ 
+🌐 [Bahasa Indonesia](README.id.md) · **English**
+ 
+**Chat casually with Elysia, a cheerful, playful, and clingy anime girl.**
+Her expression changes with her mood every time she replies~
+ 
+[![Live Demo](https://img.shields.io/badge/🌸_Try_It_Now-elysia--chat.workers.dev-ff69b4?style=for-the-badge)](https://elysia-chat.jimmydragneel01.workers.dev)
+ 
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![OpenRouter](https://img.shields.io/badge/AI-OpenRouter-6467F2)
-
+ 
 </div>
-
+ 
 ---
-
-## ✨ Fitur
-
-- 💬 **Chat gaya teman dekat.** Elysia pakai "aku" dan "kamu", kalimat pendek, dan kata gaul (dong, sih, deh, hehe).
-- 🎭 **Ekspresi yang hidup.** Setiap balasan diawali satu tag suasana hati, lalu sprite Elysia berganti sesuai tag itu.
-- 👀 **Animasi kedip.** Elysia berkedip supaya terasa lebih hidup.
-- 🔒 **API key aman.** Key OpenRouter disimpan sebagai secret di Cloudflare, tidak ada di kode maupun di browser.
-- 🛡️ **Perlindungan dasar.** Ada batas kecepatan per pengunjung, batas panjang pesan, dan batas riwayat chat.
-- 🔁 **Cadangan otomatis.** Kalau satu model sibuk atau gagal, proxy mencoba model berikutnya.
-- ⚡ **Gratis dan cepat.** Berjalan di Cloudflare Workers dan memakai model gratis dari OpenRouter.
-
-## 🎭 Ekspresi Elysia
-
+ 
+## ✨ Features
+ 
+- 💬 **Close-friend chat style.** Elysia talks in short, casual sentences with Indonesian slang, like a friend texting you.
+- 🎭 **Living expressions.** Every reply starts with one mood tag, and Elysia's sprite changes to match it.
+- 👀 **Blink animation.** Elysia blinks to feel more alive.
+- 🔒 **Safe API key.** The OpenRouter key is stored as a Cloudflare secret, never in the code or the browser.
+- 🛡️ **Basic protection.** There are per-visitor rate limits, a message length limit, and a chat history limit.
+- 🔁 **Automatic fallback.** If one model is busy or fails, the proxy tries the next one.
+- ⚡ **Free and fast.** Runs on Cloudflare Workers and uses free models from OpenRouter.
+ 
+> Note: Elysia's persona speaks Indonesian by default. You can change that in `proxy/worker.js`.
+ 
+## 🎭 Elysia's Expressions
+ 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| <img src="web/waifu-chat/img/biasa.webp" width="110"><br>**biasa** | <img src="web/waifu-chat/img/senyum.webp" width="110"><br>**senyum** | <img src="web/waifu-chat/img/senang.webp" width="110"><br>**senang** | <img src="web/waifu-chat/img/tertawa.webp" width="110"><br>**tertawa** |
-| <img src="web/waifu-chat/img/malu.webp" width="110"><br>**malu** | <img src="web/waifu-chat/img/malu_banget.webp" width="110"><br>**malu banget** | <img src="web/waifu-chat/img/sedih.webp" width="110"><br>**sedih** | <img src="web/waifu-chat/img/marah.webp" width="110"><br>**marah** |
-| <img src="web/waifu-chat/img/kesal.webp" width="110"><br>**kesal** | <img src="web/waifu-chat/img/kaget.webp" width="110"><br>**kaget** | <img src="web/waifu-chat/img/bingung.webp" width="110"><br>**bingung** | <img src="web/waifu-chat/img/lelah.webp" width="110"><br>**lelah** |
-
+| <img src="web/waifu-chat/img/biasa.webp" width="110"><br>**neutral** | <img src="web/waifu-chat/img/senyum.webp" width="110"><br>**smile** | <img src="web/waifu-chat/img/senang.webp" width="110"><br>**happy** | <img src="web/waifu-chat/img/tertawa.webp" width="110"><br>**laughing** |
+| <img src="web/waifu-chat/img/malu.webp" width="110"><br>**shy** | <img src="web/waifu-chat/img/malu_banget.webp" width="110"><br>**very shy** | <img src="web/waifu-chat/img/sedih.webp" width="110"><br>**sad** | <img src="web/waifu-chat/img/marah.webp" width="110"><br>**angry** |
+| <img src="web/waifu-chat/img/kesal.webp" width="110"><br>**annoyed** | <img src="web/waifu-chat/img/kaget.webp" width="110"><br>**surprised** | <img src="web/waifu-chat/img/bingung.webp" width="110"><br>**confused** | <img src="web/waifu-chat/img/lelah.webp" width="110"><br>**tired** |
+ 
 <!--
-Mau nambah screenshot tampilan chat?
-1. Buka web-nya, tekan tombol Print Screen / pakai Snipping Tool, simpan sebagai docs/screenshot.png
-2. Hapus tanda komentar di bawah ini:
-
+Want to add a screenshot of the chat?
+1. Open the site, take a screenshot, and save it as docs/screenshot.png
+2. Remove the comment markers around the block below:
+ 
 <div align="center">
-  <img src="docs/screenshot.png" alt="Tampilan Elysia Chat" width="700">
+  <img src="docs/screenshot.png" alt="Elysia Chat screenshot" width="700">
 </div>
 -->
-
-## 🧩 Cara Kerjanya
-
+ 
+## 🧩 How It Works
+ 
 ```
 ┌──────────────┐      ┌────────────────────┐      ┌──────────────────┐      ┌────────────┐
 │   Browser    │ ───▶ │  elysia-chat       │      │  waifu-proxy     │ ───▶ │ OpenRouter │
-│  (kamu)      │      │  (web statis)      │ ───▶ │  (Worker proxy)  │ ◀─── │   (AI)     │
+│   (you)      │      │  (static web)      │ ───▶ │  (Worker proxy)  │ ◀─── │   (AI)     │
 └──────────────┘      └────────────────────┘      └──────────────────┘      └────────────┘
 ```
-
-1. Kamu membuka web statis **elysia-chat** dan mengetik pesan.
-2. Web mengirim pesan ke Worker **waifu-proxy** lewat `POST /chat`.
-3. Worker menambahkan persona Elysia dan API key rahasia, lalu meneruskan ke OpenRouter.
-4. Balasan kembali ke browser. Tag suasana hati di awal balasan menentukan sprite yang tampil.
-
-Karena key hanya ada di Worker, pengunjung web tidak bisa melihat atau mencurinya.
-
-## 📁 Struktur Proyek
-
+ 
+1. You open the static site **elysia-chat** and type a message.
+2. The site sends your message to the **waifu-proxy** Worker via `POST /chat`.
+3. The Worker adds Elysia's persona and the secret API key, then forwards the request to OpenRouter.
+4. The reply returns to the browser. The mood tag at the start of the reply decides which sprite is shown.
+ 
+Because the key lives only in the Worker, visitors can never see or steal it.
+ 
+## 📁 Project Structure
+ 
 ```
 .
-├── proxy/                    # Cloudflare Worker (proxy ke OpenRouter)
+├── proxy/                    # Cloudflare Worker (proxy to OpenRouter)
 │   ├── worker.js
 │   └── wrangler.jsonc
-├── web/                      # Web statis
+├── web/                      # Static site
 │   ├── wrangler.jsonc
 │   └── waifu-chat/
 │       ├── index.html
 │       ├── css/
 │       ├── js/               # app.js, config.js, sprites.js
-│       └── img/              # sprite ekspresi Elysia (.webp)
+│       └── img/              # Elysia's expression sprites (.webp)
 └── .gitignore
 ```
-
-> ⚠️ `worker.js` hanya boleh ada di folder `proxy/`. Jangan pernah dimasukkan ke `web/`, karena isi folder `web/` bersifat publik.
-
-## 🚀 Deploy Sendiri
-
-### Yang dibutuhkan
-
-- [Node.js](https://nodejs.org) versi LTS
-- Akun [Cloudflare](https://dash.cloudflare.com) (gratis)
-- API key dari [OpenRouter](https://openrouter.ai)
-
-### Langkah-langkah
-
-**1. Clone repo dan login ke Cloudflare**
-
+ 
+> ⚠️ `worker.js` must only live in the `proxy/` folder. Never put it in `web/`, because everything in `web/` is public.
+ 
+## 🚀 Deploy Your Own
+ 
+### Requirements
+ 
+- [Node.js](https://nodejs.org) (LTS version)
+- A [Cloudflare](https://dash.cloudflare.com) account (free)
+- An API key from [OpenRouter](https://openrouter.ai)
+ 
+### Steps
+ 
+**1. Clone the repo and log in to Cloudflare**
+ 
 ```bash
-git clone https://github.com/NAMAKAMU/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/YOURNAME/YOUR-REPO.git
+cd YOUR-REPO
 npx wrangler login
 ```
-
-**2. Deploy proxy**
-
+ 
+**2. Deploy the proxy**
+ 
 ```bash
 cd proxy
-npx wrangler secret put OPENROUTER_KEY   # tempel key di prompt yang muncul, bukan di perintah
+npx wrangler secret put OPENROUTER_KEY   # paste the key at the prompt, not in the command
 npx wrangler deploy
 ```
-
-Catat alamat hasil deploy, misalnya `https://waifu-proxy.NAMAKAMU.workers.dev`.
-
-**3. Sambungkan web ke proxy**
-
-Buka `web/waifu-chat/js/config.js`, lalu isi `base` dengan alamat proxy tadi (tanpa `/chat` di belakang):
-
+ 
+Note the address printed after deploying, for example `https://waifu-proxy.YOURNAME.workers.dev`.
+ 
+**3. Connect the site to the proxy**
+ 
+Open `web/waifu-chat/js/config.js` and set `base` to the proxy address (without `/chat` at the end):
+ 
 ```js
 const DEFAULTS = {
   name: "Elysia",
-  base: "https://waifu-proxy.NAMAKAMU.workers.dev"
+  base: "https://waifu-proxy.YOURNAME.workers.dev"
 };
 ```
-
-**4. Deploy web**
-
-Ubah `name` di `web/wrangler.jsonc` kalau mau nama project sendiri, lalu:
-
+ 
+**4. Deploy the site**
+ 
+Change `name` in `web/wrangler.jsonc` if you want your own project name, then:
+ 
 ```bash
 cd ../web
 npx wrangler deploy
 ```
-
-Selesai! Buka alamat web yang muncul di akhir output dan sapa Elysia 💕
-
-## 🛠️ Mengubah Elysia
-
-| Mau ubah apa | Edit file | Lalu deploy dari |
+ 
+Done! Open the address shown at the end of the output and say hi to Elysia 💕
+ 
+## 🛠️ Customizing Elysia
+ 
+| What to change | Edit this file | Then deploy from |
 |---|---|---|
-| Kepribadian dan gaya bicara | `proxy/worker.js` (bagian `PERSONA`) | `proxy/` |
-| Model AI | `proxy/worker.js` (bagian `MODELS`) | `proxy/` |
-| Batas pesan per menit | `proxy/worker.js` (`MAX_PER_MENIT`) | `proxy/` |
-| Nama karakter dan alamat proxy | `web/waifu-chat/js/config.js` | `web/` |
-| Tampilan | `web/waifu-chat/css/style.css` | `web/` |
-| Gambar ekspresi | `web/waifu-chat/img/` | `web/` |
-
-Perintah deploy selalu sama: `npx wrangler deploy`.
-
-## 🔐 Catatan Keamanan
-
-- API key **tidak pernah** ditulis di file. Simpan lewat `npx wrangler secret put`.
-- Saat `secret put`, ketik nama secret di perintah dan tempel nilainya **hanya** di prompt `Enter a secret value`.
-- Folder `.wrangler/` dan `node_modules/` sudah masuk `.gitignore`.
-- Rate limit di proxy bersifat dasar. Untuk trafik besar, pertimbangkan Cloudflare Rate Limiting atau Turnstile.
-
-## 🙏 Terima Kasih
-
-- [Cloudflare Workers](https://workers.cloudflare.com) untuk hosting gratisnya
-- [OpenRouter](https://openrouter.ai) untuk akses ke berbagai model AI
-
+| Personality and speaking style | `proxy/worker.js` (`PERSONA`) | `proxy/` |
+| AI models | `proxy/worker.js` (`MODELS`) | `proxy/` |
+| Messages allowed per minute | `proxy/worker.js` (`MAX_PER_MENIT`) | `proxy/` |
+| Character name and proxy address | `web/waifu-chat/js/config.js` | `web/` |
+| Look and feel | `web/waifu-chat/css/style.css` | `web/` |
+| Expression images | `web/waifu-chat/img/` | `web/` |
+ 
+The deploy command is always the same: `npx wrangler deploy`.
+ 
+## 🔐 Security Notes
+ 
+- The API key is **never** written in any file. Store it with `npx wrangler secret put`.
+- When running `secret put`, type the secret name in the command and paste the value **only** at the `Enter a secret value` prompt.
+- `.wrangler/` and `node_modules/` are already in `.gitignore`.
+- The proxy's rate limit is basic. For heavy traffic, consider Cloudflare Rate Limiting or Turnstile.
+ 
+## 🙏 Credits
+ 
+- [Cloudflare Workers](https://workers.cloudflare.com) for the free hosting
+- [OpenRouter](https://openrouter.ai) for access to many AI models
+ 
 <div align="center">
-
-Dibuat dengan 💖 oleh **Jimmy**
-
+ 
+Made with 💖 by **Jimmy**
+ 
 </div>
+ 
