@@ -1,0 +1,43 @@
+:root{
+  --bg:#1c1530; --panel:#2a2045; --ink:#f5eefc; --muted:#b4a7cf;
+  --elysia:#ff8fb1; --me:#5b4a8f; --line:#3d3160;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(circle at 20% 10%,#33264f,var(--bg) 60%);color:var(--ink);
+  font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",system-ui,sans-serif;display:flex;justify-content:center}
+.app{display:grid;grid-template-columns:260px 1fr;width:min(960px,100%);height:100%;gap:0}
+aside{padding:20px;display:flex;flex-direction:column;align-items:center;gap:10px;border-right:1px solid var(--line)}
+#frame{width:200px;height:236px;flex:none;border-radius:22px;border:2px solid #ffb3d1;background:linear-gradient(#fff3fb,#ffdcee);overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#sprite{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block}
+aside .info{text-align:center}
+#name{font-size:1.3rem;font-weight:700;margin:0}
+#status{color:var(--muted);font-size:.85rem;margin:0;text-align:center}
+aside button{margin-top:auto}
+main{display:flex;flex-direction:column;min-height:0}
+#log{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:78%;padding:10px 14px;border-radius:18px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word}
+.bot{background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.me{background:var(--me);border-bottom-right-radius:4px;align-self:flex-end}
+.sys{align-self:center;color:var(--muted);font-size:.8rem;text-align:center}
+form{display:flex;gap:8px;padding:14px;border-top:1px solid var(--line)}
+input,textarea,select{font:inherit;color:var(--ink);background:#20193a;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+form input{flex:1}
+button{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:12px;padding:10px 16px;background:var(--elysia);color:#2b1030}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--elysia);outline-offset:2px}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:18px;width:min(520px,92vw);padding:20px}
+dialog::backdrop{background:rgba(10,6,20,.7)}
+dialog label{display:block;margin:12px 0 4px;font-size:.9rem;color:var(--muted)}
+dialog input,dialog textarea{width:100%}
+dialog textarea{min-height:110px;resize:vertical}
+.row{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+small{color:var(--muted)}
+@media (max-width:700px){
+  .app{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  aside{flex-direction:row;border-right:0;border-bottom:1px solid var(--line);padding:10px;gap:12px}
+  #frame{width:80px;height:94px;border-radius:14px}
+  aside .info{flex:1;text-align:left}
+  aside button{margin:0}
+  .msg{max-width:90%}
+}
